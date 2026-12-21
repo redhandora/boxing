@@ -8,6 +8,6 @@
 
 ## 部署
 
-静态网站。GitHub Pages 选择 `main` 分支的根目录 `/ (root)` 发布。无需安装依赖。
+静态网站。无需安装依赖。`main` 保存源文件，GitHub Pages 从 `gh-pages` 分支的根目录发布。更新时先提交到 `main`，验证后再将 `gh-pages` 快进到对应的提交。
 
 本地预览可在仓库目录运行 `python3 -m http.server 8000`，打开 http://localhost:8000/ 。
